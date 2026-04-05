@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1760956616 source:d:\iti\oop course\3rd day\magic box\main.cpp
+	<iostream>
+	<windows.h>
+
+1760956616 source:d:\iti\oop course\first week\3rd day\magic box\main.cpp
+	<iostream>
+	<windows.h>
+

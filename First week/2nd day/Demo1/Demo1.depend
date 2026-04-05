@@ -1,0 +1,18 @@
+# depslib dependency file v1.0
+1760869136 source:c:\users\dell\onedrive\desktop\demo1\main.cpp
+	<iostream>
+
+1760868758 source:c:\users\dell\onedrive\desktop\demo 2\main.cpp
+	<iostream>
+
+1760871992 source:c:\users\dell\onedrive\desktop\demo3\main.cpp
+	<iostream>
+
+1760870739 source:c:\users\dell\onedrive\desktop\demo4\main.cpp
+	<iostream>
+	<cstdlib>
+	<conio.h>
+
+1760871822 source:c:\users\dell\onedrive\desktop\demo5\main.cpp
+	<iostream>
+

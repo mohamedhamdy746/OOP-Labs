@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1762000212 source:d:\iti\pr\day12\operation\main.cpp
+	<iostream>
+	<conio.h>
+	<string.h>
+
+1762002957 source:d:\iti\oop course\second week\last day\operation\main.cpp
+	<iostream>
+	<conio.h>
+	<string.h>
+

@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1761043472 source:d:\iti\oop course\3rd day\student struct\main.cpp
+	<iostream>
+	<string.h>
+	<stdio.h>
+

@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1761977064 source:d:\iti\pr\day12\string\main.cpp
+	<iostream>
+	<string.h>
+
+1762076053 source:d:\iti\oop course\second week\last day\string\main.cpp
+	<iostream>
+	<string.h>
+

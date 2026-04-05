@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1761049345 source:d:\iti\oop course\3rd day\menu\main.cpp
+	<iostream>
+	<cstdlib>
+	<windows.h>
+	<conio.h>
+	<Windows.h>
+
+1761049384 source:d:\iti\oop course\4th day\menu\main.cpp
+	<iostream>
+	<cstdlib>
+	<windows.h>
+	<conio.h>
+	<Windows.h>
+
